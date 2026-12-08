@@ -51,7 +51,7 @@ flowchart TD
     L --> M[Investigation Result]
 
     M --> N[Pending Approval]
-    
+
     O[FastAPI] --> P[Incident API]
     O --> Q[Approval API]
     P --> R[(PostgreSQL)]
