@@ -1,0 +1,51 @@
+
+[
+  {
+    "timestamp": "2026-12-07T10:00:00Z",
+    "service": "payment-api",
+    "level": "INFO",
+    "message": "Payment API service started successfully"
+  },
+  {
+    "timestamp": "2026-12-07T10:02:00Z",
+    "service": "payment-api",
+    "level": "INFO",
+    "message": "Incoming payment requests processing normally"
+  },
+  {
+    "timestamp": "2026-12-07T10:05:00Z",
+    "service": "payment-api",
+    "level": "WARNING",
+    "message": "API response latency increased above normal threshold"
+  },
+  {
+    "timestamp": "2026-12-07T10:06:00Z",
+    "service": "payment-api",
+    "level": "WARNING",
+    "message": "Database connection pool usage reached 85 percent"
+  },
+  {
+    "timestamp": "2026-12-07T10:07:00Z",
+    "service": "payment-api",
+    "level": "ERROR",
+    "message": "Database connection acquisition timeout"
+  },
+  {
+    "timestamp": "2026-12-07T10:08:00Z",
+    "service": "payment-api",
+    "level": "ERROR",
+    "message": "Payment request processing failed due to database timeout"
+  },
+  {
+    "timestamp": "2026-12-07T10:09:00Z",
+    "service": "payment-api",
+    "level": "WARNING",
+    "message": "Multiple payment requests experiencing delayed responses"
+  },
+  {
+    "timestamp": "2026-12-07T10:10:00Z",
+    "service": "payment-api",
+    "level": "INFO",
+    "message": "Service remains active but response latency is elevated"
+  }
+]

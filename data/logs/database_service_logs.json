@@ -1,0 +1,39 @@
+
+[
+  {
+    "timestamp": "2026-12-07T10:00:00Z",
+    "service": "database-service",
+    "level": "INFO",
+    "message": "Database service is available"
+  },
+  {
+    "timestamp": "2026-12-07T10:04:00Z",
+    "service": "database-service",
+    "level": "INFO",
+    "message": "Active database connections increased"
+  },
+  {
+    "timestamp": "2026-12-07T10:06:00Z",
+    "service": "database-service",
+    "level": "WARNING",
+    "message": "Connection pool utilization reached 85 percent"
+  },
+  {
+    "timestamp": "2026-12-07T10:07:00Z",
+    "service": "database-service",
+    "level": "ERROR",
+    "message": "Connection pool capacity limit reached"
+  },
+  {
+    "timestamp": "2026-12-07T10:08:00Z",
+    "service": "database-service",
+    "level": "ERROR",
+    "message": "New database connection requests timed out"
+  },
+  {
+    "timestamp": "2026-12-07T10:10:00Z",
+    "service": "database-service",
+    "level": "WARNING",
+    "message": "Connection pool pressure remains elevated"
+  }
+]

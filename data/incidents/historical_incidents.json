@@ -1,0 +1,39 @@
+
+[
+  {
+    "incident_id": "HIST-001",
+    "title": "Payment API database timeout",
+    "service_name": "payment-api",
+    "symptoms": [
+      "high response latency",
+      "database connection timeout",
+      "payment request failures"
+    ],
+    "root_cause": "Database connection pool exhaustion",
+    "resolution": "Connection pool configuration was reviewed and adjusted."
+  },
+  {
+    "incident_id": "HIST-002",
+    "title": "Database connection saturation",
+    "service_name": "database-service",
+    "symptoms": [
+      "connection pool usage high",
+      "database connection failures",
+      "request timeout"
+    ],
+    "root_cause": "Excessive concurrent database connections",
+    "resolution": "Connection usage patterns were investigated."
+  },
+  {
+    "incident_id": "HIST-003",
+    "title": "Payment gateway network delay",
+    "service_name": "payment-api",
+    "symptoms": [
+      "slow payment responses",
+      "network latency",
+      "intermittent gateway errors"
+    ],
+    "root_cause": "Network communication delay",
+    "resolution": "Network connectivity and gateway response metrics were reviewed."
+  }
+]

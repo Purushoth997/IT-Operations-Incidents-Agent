@@ -1,0 +1,22 @@
+
+# API
+fastapi
+uvicorn[standard]
+
+# AI Agent and Local LLM
+langgraph
+langchain-ollama
+
+# Configuration and validation
+pydantic-settings
+python-dotenv
+
+# Database
+sqlalchemy[asyncio]
+asyncpg
+
+# Testing
+pytest
+pytest-asyncio
+httpx
+aiosqlite
