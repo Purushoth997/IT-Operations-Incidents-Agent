@@ -1,10 +1,12 @@
 
 from contextlib import asynccontextmanager
-
+from app.api.routes.auth import router as auth_router
 from fastapi import FastAPI
 
 from app.api.routes.incidents import router as incidents_router
 from app.api.routes.approvals import router as approvals_router
+from app.api.routes.investigations import router as investigations_router
+
 from app.config.settings import settings
 from app.database.session import close_db
 
@@ -22,6 +24,14 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
+
+# API routes
+
+app.include_router(
+    auth_router,
+    prefix="/api/v1"
+)
+
 app.include_router(
     incidents_router,
     prefix="/api/v1",
@@ -32,7 +42,14 @@ app.include_router(
     prefix="/api/v1",
 )
 
+app.include_router(
+    investigations_router,
+    prefix="/api/v1",
+)
 
+
+
+# Health check
 @app.get("/health")
 async def health_check():
     return {

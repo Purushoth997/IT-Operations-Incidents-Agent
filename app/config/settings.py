@@ -14,8 +14,12 @@ class Settings(BaseSettings):
     ollama_model: str = "llama3.2:latest"
 
     database_url: str
-
     log_level: str = "INFO"
+
+    # Authentication
+    jwt_secret_key: str | None = None
+    jwt_algorithm: str = "HS256"
+    access_token_expire_minutes: int = 30
 
     model_config = SettingsConfigDict(
         env_file=".env",
